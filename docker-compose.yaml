@@ -1,0 +1,10 @@
+version: '3'
+services:
+  student-app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    environment:
+      - CREATE_ON_STARTUP=true
+    stdin_open: true  # ← Это подключает stdin (консольный ввод)
+    tty: true         # ← Это создает псевдо-терминал
